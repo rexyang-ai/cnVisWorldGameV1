@@ -1,0 +1,18 @@
+html,body{
+  margin:0; padding:0; height:100%; overflow:hidden; background:#000;
+}
+#game{ display:block; width:100vw; height:100vh; }
+.panel{ position:absolute; left:50%; top:20%; transform:translateX(-50%); background:#1a1a1a; color:#fff; padding:20px; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,.6); width:360px; }
+.panel h1{ margin:0 0 12px; font-size:20px; }
+.row{ margin:10px 0; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.row input[type="color"]{ width:48px; height:32px; border:none; background:none; }
+.avatars .avatar{ margin-right:8px; padding:6px 10px; background:#2a2a2a; color:#fff; border:1px solid #3a3a3a; border-radius:4px; cursor:pointer; }
+.avatars .avatar.selected{ border-color:#00aaff; }
+#login{ width:100%; padding:10px; background:#00aaff; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+#hud{ position:fixed; left:0; top:0; width:100%; height:100%; pointer-events:none; }
+.chat{ position:absolute; left:50%; bottom:40px; transform:translateX(-50%); background:rgba(20,20,20,.9); padding:8px; border-radius:8px; width:480px; max-width:90%; }
+.chat.hidden{ display:none; }
+#chat-input{ width:100%; padding:10px; border:none; border-radius:6px; outline:none; font-size:14px; pointer-events:auto; }
+.weapon{ position:absolute; right:20px; bottom:20px; display:flex; gap:8px; pointer-events:auto; }
+.weapon .w{ padding:8px 10px; background:#2a2a2a; border:1px solid #3a3a3a; color:#fff; border-radius:6px; cursor:pointer; }
+.weapon .w.selected{ border-color:#00aaff; }

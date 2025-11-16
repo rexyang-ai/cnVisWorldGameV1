@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的虚拟世界</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+</head>
+<body>
+  <div id="login-panel" class="panel">
+    <h1>我的虚拟世界</h1>
+    <div class="row">
+      <label>昵称</label>
+      <input id="nickname" maxlength="16" placeholder="输入昵称">
+    </div>
+    <div class="row">
+      <label>性别</label>
+      <label><input type="radio" name="gender" value="male" checked> 男</label>
+      <label><input type="radio" name="gender" value="female"> 女</label>
+    </div>
+    <div class="row">
+      <label>衣服颜色</label>
+      <input id="color" type="color" value="#00aaff">
+    </div>
+    <div class="row avatars">
+      <label>头像</label>
+      <button data-avatar="male_1" class="avatar selected">男1</button>
+      <button data-avatar="male_2" class="avatar">男2</button>
+      <button data-avatar="female_1" class="avatar">女1</button>
+      <button data-avatar="female_2" class="avatar">女2</button>
+    </div>
+    <button id="login">登录</button>
+  </div>
+  <div id="hud">
+    <div id="chat-container" class="chat hidden">
+      <input id="chat-input" maxlength="100" placeholder="输入消息，回车发送">
+    </div>
+    <div id="weapon-bar" class="weapon">
+      <button data-weapon="sword" class="w selected">剑(1)</button>
+      <button data-weapon="axe" class="w">斧(2)</button>
+    </div>
+  </div>
+  <canvas id="game"></canvas>
+  <script src="/static/js/net.js"></script>
+  <script src="/static/js/game.js"></script>
+</body>
+</html>
